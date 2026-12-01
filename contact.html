@@ -8,17 +8,130 @@
 <body>
     <h1>Contact Us</h1>
     <p>
-        <a href="index.html">Home</a>|
+    <a href="index.html">Home</a>|
     <a href="menu.html">Menu</a>|
     <a href="About.html">About</a> |
     <a href="contact.html">Contact</a>
-    </p>
+   
+      </p>
     <h2> Visit Our Profile</h2>
     <p>
         <a href="https://www.google.com">
             visit Google
         </a>
     </p>
+    <hr>
+    <h2>Customer Registation & order Form</h2>
+    <hr>
+    <form>
+        <h3>Customer Information</h3>
+        
+        <label for="fullname">Full Name</label><br>
+        
+       <input type="text" id="fullname" name="full name"><br>
+       <br>
+       <label for="EAddress">Email Address</label><br>
+        
+       <input type="text" id="EAddress" name="Email Address"><br>
+       <br>
+       <label for="Password">Password</label><br>
+    <input type="text" id="Password" name="Password"><br>
+       <br> 
+       <label for="Phone Number">Phone Number</label><br>
+        
+       <input type="text" id="Phone Number" name="Phone Number"><br>
+        <tr>
+                <td><label>Gender:</label></td>
+                <td>
+                     <input type="radio" name="gender" value="male"/>male
+        <input type="radio" name="gender" value="female"/>female
+        <input type="radio" name="gender" value="other"/>other
+                </td>
+            </tr>
+            <br><br>
+            <tr>
+                <td>Enter birth date:</td>
+                <td><input type="date"/>
+                </td>
+            </tr>
+            
+            
+            <tr>
+                <br><br>
+                <td><label for="city">City:</label></td>
+                <td>
+                     <select name="city" id="city">
+            <option value="Mumbai">Mumbai</option>
+            <option value="Pune">Pune</option>
+            <option value="Kolhapur">Kolhapur</option>
+                     </select>
+                </td>
+            </tr>
+            <br><br>
+            <tr>
+                <td><label for="Address">Address:</label></td>
+                <td><textarea name="address" rows="4" cols="30"></textarea>
+                </td>
+            </tr>
+       <hr>
+<h3>Order Information</h3>
+<label for="quantity">Quantity</label>
+<br>
+<input 
+type="number"
+ id="quantity"
+  name="quantity">
+<br><br>
+
+<label for="deliveryDate">Preferred Delivery Date</label>
+<br>
+<input type="date" id="deliveryDate" name="deliveryDate">
+<br><br>  
+<label for="food">Select Food Item</label> <br>
+<select id="food" name="food">
+    
+    <option>
+        Veg Pizza
+    </option>
+    <option>
+        Cheese Burger
+    </option>
+    <option>
+        Pasta
+    </option>
+    <option>
+        French fries
+    </option>
+    <option>
+        Sandwitch
+    </option>
+    
+</select>
+<br><br>
+<h3>Payment Method</h3>
+<input type="radio" id="cash" name="payment">
+<label for="cash">cash</label><br>
+<input type="radio" id="UPI" name="payment">
+<label for="UPI">UPI</label><br>
+<input type="radio" id="card" name="payment">
+<label for="card">card</label><br>
+<h3>Extras</h3>
+<input type="checkbox" id="cheese" name="extras">
+<label for="cheese">Extra Cheese</label>
+<br>
+<input type="checkbox" id="drink" name="extras">
+<label for="drink">Cold drink</label>
+<br>
+<input type="checkbox" id="dessert" name="extras">
+<label for="Dessert">Dessert</label>
+<br><br>
+<h3>Delivery Instructions</h3>
+<label for="address">Delivery Address</label><br>
+<textarea id="address" name="address" rows="5" cols="40"></textarea> 
+<br><br>
+<input type="submit" value="Registration"/>&nbsp;&nbsp;
+                <input type="reset" value="Reset"/>
+</form>
     
 </body>
 </html>
